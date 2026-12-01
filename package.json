@@ -28,7 +28,5 @@
   "pi": {
     "skills": [
       "./skills"
-    ],
-    "image": "https://hollyw.app/opengraph-image"
-  }
+    ]  }
 }
