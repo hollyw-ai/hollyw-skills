@@ -1,0 +1,34 @@
+{
+  "name": "hollyw-skills",
+  "version": "0.1.0",
+  "description": "hollyw ai skills for Pi and other agents: generate AI videos and images, swap a character into a video, upscale, and cut long videos into shorts through the hollyw API.",
+  "keywords": [
+    "pi-package",
+    "skills",
+    "ai-video",
+    "text-to-video",
+    "ai-image",
+    "video-generation",
+    "shorts",
+    "hollyw"
+  ],
+  "homepage": "https://hollyw.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hollyw-ai/hollyw-skills.git"
+  },
+  "bugs": "https://github.com/hollyw-ai/hollyw-skills/issues",
+  "author": "hollyw ai <contact@hollyw.app>",
+  "license": "MIT",
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ],
+    "image": "https://hollyw.app/opengraph-image"
+  }
+}
